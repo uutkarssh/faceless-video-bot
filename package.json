@@ -1,0 +1,28 @@
+{
+  "name": "faceless-video-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Faceless 9:16 Hindi shorts: Remotion motion graphics + ElevenLabs voice + GitHub Actions render",
+  "scripts": {
+    "studio": "remotion studio",
+    "typecheck": "tsc -p .",
+    "voice": "python3 tools/make_voice.py",
+    "media": "python3 tools/fetch_media.py",
+    "sfx": "python3 tools/make_sfx.py",
+    "register": "python3 tools/register.py"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.534",
+    "@remotion/cli": "4.0.534",
+    "@remotion/google-fonts": "4.0.534",
+    "@remotion/renderer": "4.0.534",
+    "puppeteer-core": "23.11.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.534"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "typescript": "5.9.3"
+  }
+}

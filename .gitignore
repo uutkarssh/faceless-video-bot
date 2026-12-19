@@ -1,0 +1,9 @@
+node_modules/
+.venv/
+work/
+out/
+tmp/
+*.log
+.DS_Store
+.remotion/
+public/music/

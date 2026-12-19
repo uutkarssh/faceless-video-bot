@@ -1,0 +1,14 @@
+{
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (Deep, Resonant and Comforting) — documentary narrator",
+  "model_id": "eleven_multilingual_v2",
+  "output_format": "mp3_44100_128",
+  "voice_settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true
+  },
+  "slug": "history-of-computers",
+  "language": "hi"
+}

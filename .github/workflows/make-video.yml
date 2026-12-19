@@ -1,0 +1,129 @@
+name: make-video
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "reel slug (folder in work/ and public/reels/)"
+        default: "history-of-computers"
+      script:
+        description: "optional: new Hindi script text (replaces script.txt; voice regenerates only if you also delete public/reels/<slug>/voice.mp3)"
+        default: ""
+  push:
+    branches: [main]
+    paths: ["script.txt"]
+
+concurrency:
+  group: make-video-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TOPIC: ${{ github.event_name == 'workflow_dispatch' && inputs.topic || 'history-of-computers' }}
+      REMOTION_GL: swangle
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: System deps (ffmpeg, Devanagari fonts, Chrome libs)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-noto-ui-core \
+            libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 \
+            libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2 libpango-1.0-0 libcairo2
+
+      - name: Cache node_modules
+        uses: actions/cache@v4
+        with:
+          path: node_modules
+          key: node-modules-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          restore-keys: node-modules-${{ runner.os }}-
+
+      - name: Cache fetched media
+        uses: actions/cache@v4
+        with:
+          path: public/reels
+          key: media-${{ env.TOPIC }}-${{ hashFiles(format('work/{0}/media_spec.json', env.TOPIC)) }}
+          restore-keys: media-${{ env.TOPIC }}-
+
+      - name: npm ci
+        run: npm ci --no-audit --no-fund
+
+      - name: pip deps
+        run: pip install numpy requests
+
+      - name: Apply optional script input
+        if: github.event_name == 'workflow_dispatch' && inputs.script != ''
+        env:
+          NEW_SCRIPT: ${{ inputs.script }}
+        run: printf '%s' "$NEW_SCRIPT" > script.txt
+
+      - name: Voice (ElevenLabs, cached)
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 tools/make_voice.py
+
+      - name: Media (Wikimedia -> Openverse -> Pexels -> Pixabay -> Pollinations)
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          MEDIA_API_DELAY: "2"
+        run: python3 tools/fetch_media.py work/$TOPIC/media_spec.json
+
+      - name: Plan (shot list + SFX recipe)
+        run: python3 "work/$TOPIC/build.py"
+
+      - name: Register + TypeScript check (must be clean)
+        run: |
+          python3 tools/register.py
+          npx tsc -p .
+
+      - name: SFX + music bed
+        run: python3 tools/make_sfx.py 120
+
+      - name: Browser for Remotion
+        run: npx remotion browser ensure
+
+      - name: Stills (check sheet, 70% of every shot)
+        run: node tools/stills.mjs "FG-$TOPIC" "work/$TOPIC/stills" 0.4
+
+      - name: Render video (chunks, concurrency 2) + mix + repair + QC
+        run: bash tools/render.sh "$TOPIC"
+
+      - name: Upload video + stills + report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.TOPIC }}-video
+          retention-days: 30
+          path: |
+            out/${{ env.TOPIC }}_final.mp4
+            work/${{ env.TOPIC }}/stills/*.jpg
+            work/${{ env.TOPIC }}/check.txt
+            work/${{ env.TOPIC }}/sfx.json
+            out/*.cues.txt
+            public/reels/${{ env.TOPIC }}/media.json
+            public/reels/${{ env.TOPIC }}/transcript.json
+
+      - name: Upload fetched media (so it can be committed back)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.TOPIC }}-media
+          retention-days: 30
+          path: |
+            public/reels/${{ env.TOPIC }}/img
+            public/reels/${{ env.TOPIC }}/vid
+            public/reels/${{ env.TOPIC }}/media.json

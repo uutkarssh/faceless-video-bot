@@ -1,0 +1,42 @@
+{
+ "smartphone_modern": {
+  "id": "smartphone_modern",
+  "file": "reels/history-of-computers/img/smartphone_modern.jpg",
+  "source": "https://pixabay.com/photos/night-scene-woman-phone-young-adult-10215056/",
+  "url": "https://pixabay.com/get/g7f61f21a62870efcbec03df477d1e999f4c0bc07dc01288d90d09fa30738fa4267d69cbb05bd89103141ccaa86d234ef35ed6450233670ac3211551425b54121_1280.png",
+  "license": "Pixabay Content License (free, no attribution required)",
+  "author": "Ayajiw"
+ },
+ "circuit_macro": {
+  "id": "circuit_macro",
+  "file": "reels/history-of-computers/img/circuit_macro.jpg",
+  "source": "https://pixabay.com/photos/circuit-board-computer-chip-564811/",
+  "url": "https://pixabay.com/get/geeb001169224cbf7711a030ff47ae4e8d90dd02a118c1f70bafd6105270562792555c91ab612ef288230142d5aa3b76598416ef68cc4772b7c673040bcef007a_1280.jpg",
+  "license": "Pixabay Content License (free, no attribution required)",
+  "author": "blickpixel"
+ },
+ "ai_neural": {
+  "id": "ai_neural",
+  "file": "reels/history-of-computers/img/ai_neural.jpg",
+  "source": "https://pixabay.com/photos/bitcoin-cryptocurrency-blockchain-3014614/",
+  "url": "https://pixabay.com/get/g05399054117dc5df06f9cd3ddd7373bcbc42ec44202d7fa4866275a4c0aedc6f37299dbc32497cf5e52803eca5ae71c2eee1df0d17345fb9574dad0885ec9bf5_1280.jpg",
+  "license": "Pixabay Content License (free, no attribution required)",
+  "author": "TheDigitalArtist"
+ },
+ "server_room": {
+  "id": "server_room",
+  "file": "reels/history-of-computers/vid/server_room.mp4",
+  "source": "https://pixabay.com/videos/id-391370/",
+  "url": "https://cdn.pixabay.com/video/2026/11/25/391370_medium.mp4",
+  "license": "Pixabay Content License (free, no attribution required)",
+  "author": "lazarosv"
+ },
+ "phone_hand": {
+  "id": "phone_hand",
+  "file": "reels/history-of-computers/vid/phone_hand.mp4",
+  "source": "https://pixabay.com/videos/id-3172/",
+  "url": "https://cdn.pixabay.com/video/2016/05/12/3172-166338958_medium.mp4",
+  "license": "Pixabay Content License (free, no attribution required)",
+  "author": "Coverr-Free-Footage"
+ }
+}

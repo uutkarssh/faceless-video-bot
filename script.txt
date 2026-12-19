@@ -1,0 +1,21 @@
+साल 1946। दुनिया का पहला electronic computer ENIAC — पूरा कमरा जितना बड़ा, 30 टन भारी! और आपकी जेब का phone? उससे करोड़ों गुना ताकतवर। चलिए, देखते हैं computer की पूरी कहानी।
+
+हज़ारों साल पहले गणना शुरू हुई ऐबेकस से — मनके गिनकर जोड़-घटाव। 1642 में Pascal ने पहली mechanical calculator बनाई।
+
+1822 में Charles Babbage ने Difference Engine का idea दिया, 1837 में Analytical Engine — modern computer का जनक। साथी Ada Lovelace ने लिखी दुनिया की पहली program — पहली programmer!
+
+दूसरे विश्व युद्ध में Alan Turing ने जर्मनी का गुप्त Enigma code तोड़ा — computer science की नींव रखी।
+
+उस ENIAC में — 17 हज़ार से ज़्यादा vacuum tubes, 70 हज़ार resistors! एक पूरा कमरा खा गया।
+
+फिर revolution — 1947 में Bell Labs में जन्मा transistor। छोटा, सस्ता, भरोसेमंद। 1958 में integrated circuit, 1971 में Intel 4004 — पूरा computer एक चिप पर!
+
+1981 में IBM PC और Apple — computer अब घर-घर। Microsoft का software हर जगह।
+
+1991 में Tim Berners-Lee की World Wide Web — जानकारी seconds में, दुनिया भर में।
+
+2007 में iPhone आया — पूरा computer आपकी हथेली में। और आज की चिप में 92 अरब से ज़्यादा transistors!
+
+आज AI का दौर — ChatGPT जैसे tools करोड़ों लोग रोज़ इस्तेमाल करते हैं।
+
+80 साल में — कमरे से जेब तक! यही है computer का सफ़र। ऐसी कहानियाँ चाहिए? Follow करें!
