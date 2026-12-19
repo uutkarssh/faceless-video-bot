@@ -38,5 +38,125 @@
   "url": "https://cdn.pixabay.com/video/2016/05/12/3172-166338958_medium.mp4",
   "license": "Pixabay Content License (free, no attribution required)",
   "author": "Coverr-Free-Footage"
+ },
+ "eniac": {
+  "id": "eniac",
+  "file": "reels/history-of-computers/img/eniac.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ENIAC_at_Moore_School_of_Electrical_Engineering_(2026-09-21).webp",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/ENIAC_at_Moore_School_of_Electrical_Engineering_%282026-09-21%29.webp/1920px-ENIAC_at_Moore_School_of_Electrical_Engineering_%282026-09-21%29.webp?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY 4.0",
+  "author": "Logg Tandy"
+ },
+ "babbage": {
+  "id": "babbage",
+  "file": "reels/history-of-computers/img/babbage.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Charles_Babbage_-_1860.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Charles_Babbage_-_1860.jpg/1920px-Charles_Babbage_-_1860.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author"
+ },
+ "difference_engine": {
+  "id": "difference_engine",
+  "file": "reels/history-of-computers/img/difference_engine.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Difference_engine.JPG",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Difference_engine.JPG/1920px-Difference_engine.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY-SA 3.0",
+  "author": "Allan J. Cronin"
+ },
+ "ada": {
+  "id": "ada",
+  "file": "reels/history-of-computers/img/ada.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ada_Lovelace.jpg/1920px-Ada_Lovelace.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "Public domain",
+  "author": "Margaret Sarah Carpenter"
+ },
+ "turing": {
+  "id": "turing",
+  "file": "reels/history-of-computers/img/turing.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Turing-statue-Bletchley_14.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Turing-statue-Bletchley_14.jpg/1920px-Turing-statue-Bletchley_14.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY-SA 3.0",
+  "author": "Antoine Taveneaux"
+ },
+ "enigma": {
+  "id": "enigma",
+  "file": "reels/history-of-computers/img/enigma.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Enigma-IMG_0484-black.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Enigma-IMG_0484-black.jpg/1920px-Enigma-IMG_0484-black.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY-SA 2.0 fr",
+  "author": "Rama"
+ },
+ "vacuum_tube": {
+  "id": "vacuum_tube",
+  "file": "reels/history-of-computers/img/vacuum_tube.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Vacuum_tube_Philips_E88CC_double_triode_Special_Quality_IMG_7907.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Vacuum_tube_Philips_E88CC_double_triode_Special_Quality_IMG_7907.jpg/1920px-Vacuum_tube_Philips_E88CC_double_triode_Special_Quality_IMG_7907.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY-SA 4.0",
+  "author": "Alex P. Kok"
+ },
+ "transistor": {
+  "id": "transistor",
+  "file": "reels/history-of-computers/img/transistor.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Replica-of-first-transistor.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Replica-of-first-transistor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "license": "Public domain",
+  "author": "Federal employee"
+ },
+ "intel4004": {
+  "id": "intel4004",
+  "file": "reels/history-of-computers/img/intel4004.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_C4004.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Intel_C4004.jpg/1920px-Intel_C4004.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY-SA 4.0",
+  "author": "Thomas Nguyen"
+ },
+ "ibm_pc": {
+  "id": "ibm_pc",
+  "file": "reels/history-of-computers/img/ibm_pc.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ibm5150mobo1984black.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ibm5150mobo1984black.jpg/1920px-Ibm5150mobo1984black.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC0",
+  "author": "Oligopolism"
+ },
+ "apple2": {
+  "id": "apple2",
+  "file": "reels/history-of-computers/img/apple2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Apple_II-IMG_7064.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Apple_II-IMG_7064.jpg/1920px-Apple_II-IMG_7064.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY-SA 2.0 fr",
+  "author": "Rama &amp; Musée Bolo"
+ },
+ "berners_lee": {
+  "id": "berners_lee",
+  "file": "reels/history-of-computers/img/berners_lee.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tim_Berners-Lee_at_the_2025_Web_Summit_(Cropped).jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tim_Berners-Lee_at_the_2025_Web_Summit_%28Cropped%29.jpg/1920px-Tim_Berners-Lee_at_the_2025_Web_Summit_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY 4.0",
+  "author": "Summit"
+ },
+ "first_website": {
+  "id": "first_website",
+  "file": "reels/history-of-computers/img/first_website.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:NASA_Website_Homepage_-_April_25,_2015.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/NASA_Website_Homepage_-_April_25%2C_2015.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "license": "Public domain",
+  "author": "NASA, Page Editor: Jim Wilson, NASA Official: Brian Dunbar"
+ },
+ "iphone": {
+  "id": "iphone",
+  "file": "reels/history-of-computers/img/iphone.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:First_iPhone_Macworld_2007_DSCF1286.agr.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/First_iPhone_Macworld_2007_DSCF1286.agr.jpg/1920px-First_iPhone_Macworld_2007_DSCF1286.agr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "CC BY-SA 4.0",
+  "author": "ArnoldReinhold"
+ },
+ "abacus": {
+  "id": "abacus",
+  "file": "reels/history-of-computers/img/abacus.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Abacus_(PSF).png",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Abacus_%28PSF%29.png/1920px-Abacus_%28PSF%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "license": "Public domain",
+  "author": "Pearson Scott Foresman"
  }
 }

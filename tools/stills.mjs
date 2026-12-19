@@ -19,7 +19,7 @@ let secs;
 if (secsArg) {
   secs = secsArg.split(",").map(Number);
 } else {
-  const slug = id.replace(/^FG-/, "").replace(/-/g, "_");
+  const slug = id.replace(/^FG-/, ""); // reel folders keep their dashed slug (e.g. history-of-computers)
   const plan = JSON.parse(fs.readFileSync(path.resolve("src/reels", slug, "editPlan.json"), "utf8"));
   secs = plan.shots.map((s) => Math.round((s.start + (s.end - s.start) * 0.7) * 100) / 100);
 }

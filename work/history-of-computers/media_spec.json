@@ -9,7 +9,7 @@
    "ENIAC engineers programming"
   ],
   "pollinations": "ENIAC vacuum tube computer room 1946, black and white historical photo, giant room-sized computer with panels and cables, documentary style",
-  "pick": "ENIAC|Moore|programmer"
+  "pick": "women|two|programmers|operators|Glen|Betty|1946|black_and_white"
  },
  {
   "id": "babbage",
@@ -54,7 +54,7 @@
    "Alan Turing 1939"
   ],
   "pollinations": "Alan Turing portrait photograph 1940, codebreaker, suit and tie, black and white historical photo",
-  "pick": "[Tt]uring"
+  "pick": "photograph|photo|Aged|1930|1939|1940|portrait"
  },
  {
   "id": "enigma",

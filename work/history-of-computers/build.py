@@ -6,6 +6,7 @@ line-draw SVG illustrations for the machines, and real photos (Ken Burns + grain
 Run: python3 work/history-of-computers/build.py
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -24,7 +25,8 @@ def credit(a, what="Photo"):
     m = MEDIA[a]
     src = (m.get("source") or m.get("page") or "")
     dom = "Wikimedia Commons" if "wikimedia" in src else ("Pixabay" if "pixabay" in src or "pixabay" in (m.get("url") or "") else "source")
-    return f"{what}: {str(m.get('author'))[:28]} • {str(m.get('license'))[:34]} • {dom}"
+    author = re.sub(r"(Unknown author)+", "Unknown author", str(m.get("author")))[:28]
+    return f"{what}: {author} • {str(m.get('license'))[:34]} • {dom}"
 
 OLD_FX = ["grain", "scanlines"]
 NEW_FX = ["grain"]

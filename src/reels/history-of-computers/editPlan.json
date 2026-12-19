@@ -175,8 +175,8 @@
    "fx": [],
    "props": {
     "left": {
-     "text": "कमरा",
-     "label": "ENIAC 1946",
+     "src": "reels/history-of-computers/img/eniac.jpg",
+     "label": "ENIAC (1946)",
      "at": 0.0667
     },
     "right": {
@@ -345,7 +345,7 @@
     "at": -16.1333,
     "caption": "ऐबेकस",
     "captionAt": -16.1133,
-    "credit": null
+    "credit": "Photo: Pearson Scott Foresman • Public domain • Wikimedia Commons"
    },
    "spoken": "से मनके गिनकर जोड़-घटाव"
   },
@@ -437,30 +437,28 @@
   },
   {
    "id": "B2",
-   "block": "FgKinetic",
+   "block": "FgPhoto",
    "start": 24.5,
    "end": 26.3,
    "bg": "grid",
    "cam": "pushIn",
    "glitch": false,
-   "fx": [],
+   "fx": [
+    "grain",
+    "scanlines"
+   ],
    "props": {
-    "lines": [
-     {
-      "words": [
-       {
-        "text": "Charles",
-        "at": 0.05
-       },
-       {
-        "text": "Babbage",
-        "at": 0.35
-       }
-      ],
-      "mode": "slam",
-      "size": 88
-     }
-    ]
+    "bw": true,
+    "sepia": 0.25,
+    "src": "reels/history-of-computers/img/babbage.jpg",
+    "credit": "Photo: Unknown author • Public domain • Wikimedia Commons",
+    "z0": 1.1,
+    "z1": 1.22,
+    "panX": -30,
+    "caption": {
+     "text": "Charles Babbage",
+     "at": -24.35
+    }
    },
    "spoken": "Babbage ने Difference Engine"
   },
@@ -520,47 +518,55 @@
   },
   {
    "id": "B5",
-   "block": "FgSVGDraw",
+   "block": "FgPhoto",
    "start": 29.2,
    "end": 32.0333,
-   "bg": "particles",
+   "bg": "grid",
    "cam": "pushIn",
    "glitch": false,
-   "fx": [],
+   "fx": [
+    "grain",
+    "scanlines"
+   ],
    "props": {
-    "ill": "gear",
-    "at": -29.1,
-    "caption": "modern computer का जनक",
-    "captionAt": -28.15
+    "sepia": 0.3,
+    "torn": true,
+    "src": "reels/history-of-computers/img/difference_engine.jpg",
+    "credit": "Photo: Allan J. Cronin • CC BY-SA 3.0 • Wikimedia Commons",
+    "z0": 1.06,
+    "z1": 1.18,
+    "panX": 40,
+    "caption": {
+     "text": "modern computer का जनक",
+     "at": -28.1
+    }
    },
    "spoken": "Engine modern computer का जनक साथी"
   },
   {
    "id": "B6",
-   "block": "FgKinetic",
+   "block": "FgPhoto",
    "start": 32.0333,
    "end": 33.9333,
-   "bg": "particles",
-   "cam": "pushIn",
+   "bg": "grid",
+   "cam": "pullOut",
    "glitch": false,
-   "fx": [],
+   "fx": [
+    "grain",
+    "scanlines"
+   ],
    "props": {
-    "lines": [
-     {
-      "words": [
-       {
-        "text": "Ada",
-        "at": 0.0667
-       },
-       {
-        "text": "Lovelace",
-        "at": 0.3667
-       }
-      ],
-      "mode": "slam",
-      "size": 88
-     }
-    ]
+    "bw": true,
+    "sepia": 0.25,
+    "src": "reels/history-of-computers/img/ada.jpg",
+    "credit": "Photo: Margaret Sarah Carpenter • Public domain • Wikimedia Commons",
+    "z0": 1.12,
+    "z1": 1.04,
+    "panY": 30,
+    "caption": {
+     "text": "Ada Lovelace",
+     "at": -31.8833
+    }
    },
    "spoken": "Ada Lovelace ने लिखी दुनिया की पहली"
   },
@@ -668,30 +674,28 @@
   },
   {
    "id": "T2",
-   "block": "FgKinetic",
+   "block": "FgPhoto",
    "start": 38.0333,
    "end": 39.7333,
-   "bg": "particles",
+   "bg": "grid",
    "cam": "pushIn",
    "glitch": false,
-   "fx": [],
+   "fx": [
+    "grain",
+    "scanlines"
+   ],
    "props": {
-    "lines": [
-     {
-      "words": [
-       {
-        "text": "Alan",
-        "at": 0.0667
-       },
-       {
-        "text": "Turing",
-        "at": 0.4167
-       }
-      ],
-      "mode": "slam",
-      "size": 88
-     }
-    ]
+    "bw": true,
+    "sepia": 0.2,
+    "src": "reels/history-of-computers/img/turing.jpg",
+    "credit": "Photo: Antoine Taveneaux • CC BY-SA 3.0 • Wikimedia Commons",
+    "z0": 1.08,
+    "z1": 1.2,
+    "panX": -40,
+    "caption": {
+     "text": "Alan Turing",
+     "at": -37.8833
+    }
    },
    "spoken": "ने जर्मनी का गुप्त"
   },
@@ -714,68 +718,53 @@
   },
   {
    "id": "T4",
-   "block": "FgKinetic",
+   "block": "FgPhoto",
    "start": 41.9333,
    "end": 43.6333,
-   "bg": "rain",
+   "bg": "grid",
    "cam": "pushIn",
    "glitch": false,
-   "fx": [],
+   "fx": [
+    "grain",
+    "scanlines"
+   ],
    "props": {
-    "lines": [
-     {
-      "words": [
-       {
-        "text": "computer",
-        "at": 0.0667
-       },
-       {
-        "text": "science",
-        "at": 0.4667
-       },
-       {
-        "text": "की",
-        "at": 0.7667
-       },
-       {
-        "text": "नींव",
-        "at": 0.9167
-       },
-       {
-        "text": "रखी",
-        "at": 1.1667
-       }
-      ],
-      "mode": "rise",
-      "size": 62
-     }
-    ]
+    "sepia": 0.25,
+    "src": "reels/history-of-computers/img/enigma.jpg",
+    "credit": "Photo: Rama • CC BY-SA 2.0 fr • Wikimedia Commons",
+    "z0": 1.1,
+    "z1": 1.24,
+    "panX": 50,
+    "caption": {
+     "text": "computer science की नींव",
+     "at": -41.6333
+    }
    },
    "spoken": "की नींव रखी उस"
   },
   {
    "id": "E1",
-   "block": "FgKinetic",
+   "block": "FgPhoto",
    "start": 43.6333,
    "end": 45.0333,
-   "bg": "rain",
+   "bg": "grid",
    "cam": "pushIn",
    "glitch": true,
-   "fx": [],
+   "fx": [
+    "grain",
+    "scanlines"
+   ],
    "props": {
-    "lines": [
-     {
-      "words": [
-       {
-        "text": "ENIAC",
-        "at": -43.4833
-       }
-      ],
-      "mode": "slam",
-      "size": 120,
-      "color": "#22E4FF"
-     }
-    ]
+    "sepia": 0.2,
+    "torn": true,
+    "src": "reels/history-of-computers/img/eniac.jpg",
+    "credit": "Photo: Logg Tandy • CC BY 4.0 • Wikimedia Commons",
+    "z0": 1.08,
+    "z1": 1.16,
+    "caption": {
+     "text": "ENIAC",
+     "at": -43.4333
+    }
    },
    "spoken": "ENIAC में 17"
   },
@@ -819,19 +808,26 @@
   },
   {
    "id": "E4",
-   "block": "FgSVGDraw",
+   "block": "FgPhoto",
    "start": 49.1667,
    "end": 50.7333,
-   "bg": "particles",
+   "bg": "grid",
    "cam": "pushIn",
    "glitch": false,
-   "fx": [],
+   "fx": [
+    "grain",
+    "scanlines"
+   ],
    "props": {
-    "color": "#FFB020",
-    "ill": "vacuum",
-    "at": -49.0867,
-    "caption": "पूरा कमरा खा गया!",
-    "captionAt": -48.8667
+    "sepia": 0.15,
+    "src": "reels/history-of-computers/img/vacuum_tube.jpg",
+    "credit": "Photo: Alex P. Kok • CC BY-SA 4.0 • Wikimedia Commons",
+    "z0": 1.15,
+    "z1": 1.28,
+    "caption": {
+     "text": "पूरा कमरा खा गया!",
+     "at": -48.9167
+    }
    },
    "spoken": "एक पूरा कमरा खा गया फिर"
   },
@@ -884,17 +880,21 @@
   },
   {
    "id": "R3",
-   "block": "FgSVGDraw",
+   "block": "FgPhoto",
    "start": 54.1333,
    "end": 55.0333,
    "bg": "grid",
    "cam": "pushIn",
    "glitch": false,
-   "fx": [],
+   "fx": [
+    "grain"
+   ],
    "props": {
-    "ill": "transistor",
-    "at": -54.0833,
-    "caption": null
+    "src": "reels/history-of-computers/img/transistor.jpg",
+    "credit": "Photo: Federal employee • Public domain • Wikimedia Commons",
+    "z0": 1.18,
+    "z1": 1.3,
+    "panY": -30
    },
    "spoken": "छोटा"
   },
@@ -964,18 +964,24 @@
   },
   {
    "id": "R7",
-   "block": "FgSVGDraw",
+   "block": "FgPhoto",
    "start": 61.3333,
    "end": 63.7333,
-   "bg": "particles",
+   "bg": "grid",
    "cam": "pushIn",
    "glitch": false,
-   "fx": [],
+   "fx": [
+    "grain"
+   ],
    "props": {
-    "ill": "chip",
-    "at": -61.2333,
-    "caption": "पूरा computer एक चिप पर!",
-    "captionAt": -60.2333
+    "src": "reels/history-of-computers/img/intel4004.jpg",
+    "credit": "Photo: Thomas Nguyen • CC BY-SA 4.0 • Wikimedia Commons",
+    "z0": 1.16,
+    "z1": 1.28,
+    "caption": {
+     "text": "पूरा computer एक चिप पर!",
+     "at": -60.1833
+    }
    },
    "spoken": "4004 पूरा computer एक चिप पर"
   },
@@ -998,77 +1004,49 @@
   },
   {
    "id": "P2",
-   "block": "FgKinetic",
+   "block": "FgPhoto",
    "start": 66.0333,
    "end": 68.3333,
    "bg": "grid",
    "cam": "pushIn",
    "glitch": false,
-   "fx": [],
+   "fx": [
+    "grain"
+   ],
    "props": {
-    "lines": [
-     {
-      "words": [
-       {
-        "text": "computer",
-        "at": 0.0667
-       },
-       {
-        "text": "अब",
-        "at": 0.5667
-       },
-       {
-        "text": "घर-घर!",
-        "at": 0.9667
-       }
-      ],
-      "mode": "slam",
-      "size": 90,
-      "color": "#22E4FF"
-     }
-    ]
+    "src": "reels/history-of-computers/img/ibm_pc.jpg",
+    "credit": "Photo: Oligopolism • CC0 • Wikimedia Commons",
+    "z0": 1.08,
+    "z1": 1.2,
+    "panX": -30,
+    "caption": {
+     "text": "computer अब घर-घर",
+     "at": -65.2333
+    }
    },
    "spoken": "और Apple computer अब घर-घर Microsoft"
   },
   {
    "id": "P3",
-   "block": "FgKinetic",
+   "block": "FgPhoto",
    "start": 68.3333,
    "end": 70.4333,
-   "bg": "rain",
+   "bg": "grid",
    "cam": "whipR",
    "glitch": false,
-   "fx": [],
+   "fx": [
+    "grain"
+   ],
    "props": {
-    "lines": [
-     {
-      "words": [
-       {
-        "text": "Microsoft",
-        "at": 0.0667
-       },
-       {
-        "text": "का",
-        "at": 0.4667
-       },
-       {
-        "text": "software",
-        "at": 0.6667
-       },
-       {
-        "text": "हर",
-        "at": 1.0167
-       },
-       {
-        "text": "जगह",
-        "at": 1.2167
-       }
-      ],
-      "mode": "slideR",
-      "size": 60,
-      "color": "#22E4FF"
-     }
-    ]
+    "src": "reels/history-of-computers/img/apple2.jpg",
+    "credit": "Photo: Rama &amp; Musée Bolo • CC BY-SA 2.0 fr • Wikimedia Commons",
+    "z0": 1.06,
+    "z1": 1.18,
+    "panX": 40,
+    "caption": {
+     "text": "Microsoft का software हर जगह",
+     "at": -67.7833
+    }
    },
    "spoken": "का software हर जगह 1991"
   },
@@ -1091,81 +1069,73 @@
   },
   {
    "id": "N2",
-   "block": "FgKinetic",
+   "block": "FgPhoto",
    "start": 71.9333,
    "end": 73.6333,
    "bg": "grid",
    "cam": "pushIn",
    "glitch": false,
-   "fx": [],
+   "fx": [
+    "grain"
+   ],
    "props": {
-    "lines": [
-     {
-      "words": [
-       {
-        "text": "Tim",
-        "at": 0.0667
-       },
-       {
-        "text": "Berners-Lee",
-        "at": 0.3667
-       }
-      ],
-      "mode": "slam",
-      "size": 84
-     }
-    ]
+    "src": "reels/history-of-computers/img/berners_lee.jpg",
+    "credit": "Photo: Summit • CC BY 4.0 • Wikimedia Commons",
+    "z0": 1.1,
+    "z1": 1.22,
+    "panX": -30,
+    "caption": {
+     "text": "Tim Berners-Lee",
+     "at": -71.7833
+    }
    },
    "spoken": "की World Wide Web जानकारी"
   },
   {
    "id": "N3",
-   "block": "FgSVGDraw",
+   "block": "FgPhoto",
    "start": 73.6333,
    "end": 75.0,
-   "bg": "particles",
+   "bg": "grid",
    "cam": "pushIn",
    "glitch": false,
-   "fx": [],
+   "fx": [
+    "grain"
+   ],
    "props": {
-    "ill": "network",
-    "at": -73.5333,
-    "caption": "जानकारी seconds में",
-    "captionAt": -73.3333
+    "src": "reels/history-of-computers/img/first_website.jpg",
+    "credit": "Photo: NASA, Page Editor: Jim Wilso • Public domain • Wikimedia Commons",
+    "z0": 1.05,
+    "z1": 1.12,
+    "panY": -25,
+    "caption": {
+     "text": "जानकारी seconds में",
+     "at": -73.3333
+    }
    },
    "spoken": "seconds में दुनिया"
   },
   {
    "id": "N4",
-   "block": "FgKinetic",
+   "block": "FgPhoto",
    "start": 75.0,
    "end": 76.3333,
-   "bg": "particles",
+   "bg": "grid",
    "cam": "whipR",
    "glitch": false,
-   "fx": [],
+   "fx": [
+    "grain"
+   ],
    "props": {
-    "lines": [
-     {
-      "words": [
-       {
-        "text": "दुनिया",
-        "at": 0.02
-       },
-       {
-        "text": "भर",
-        "at": 0.32
-       },
-       {
-        "text": "में!",
-        "at": 0.5
-       }
-      ],
-      "mode": "slam",
-      "size": 90,
-      "color": "#22E4FF"
-     }
-    ]
+    "src": "reels/history-of-computers/img/first_website.jpg",
+    "credit": "Photo: NASA, Page Editor: Jim Wilso • Public domain • Wikimedia Commons",
+    "z0": 1.1,
+    "z1": 1.2,
+    "panX": 30,
+    "caption": {
+     "text": "दुनिया भर में!",
+     "at": -74.85
+    }
    },
    "spoken": "भर में 2007"
   },
@@ -1391,7 +1361,7 @@
    "fx": [],
    "props": {
     "left": {
-     "text": "कमरा",
+     "src": "reels/history-of-computers/img/eniac.jpg",
      "label": "1946: पूरा कमरा",
      "at": -91.5
     },
