@@ -11,16 +11,16 @@ fails, notes = [], []
 
 
 def probe(args):
-    return subprocess.run(["ffprobe", "-v", "error", *args, str(video)], capture_output=True, text=True).stdout.strip()
+    return subprocess.run(["ffprobe", "-v", "error", "-of", "csv=p=0", *args, str(video)], capture_output=True, text=True, stdin=subprocess.DEVNULL).stdout.strip()
 
 
-w, h = probe(["-select_streams", "v:0", "-show_entries", "stream=width,height"]).split(",")
+wh = probe(["-select_streams", "v:0", "-show_entries", "stream=width,height"]).split(",")
+w, h = (wh + ["0", "0"])[:2]
 fr = probe(["-select_streams", "v:0", "-show_entries", "stream=r_frame_rate"])
 fps = round(eval(fr)) if "/" in fr else float(fr)
 dur = float(probe(["-show_entries", "format=duration"]))
-vpeak = float(probe(["-select_streams", "v:0", "-show_entries", "stream=duration"]))
 vdur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(voice)],
-                            capture_output=True, text=True).stdout)
+                            capture_output=True, text=True, stdin=subprocess.DEVNULL).stdout)
 
 if (int(w), int(h)) != (1080, 1920):
     fails.append(f"resolution {w}x{h} != 1080x1920")
@@ -32,15 +32,15 @@ if not (vdur - 0.4 <= dur <= vdur + 1.6):
 # frame count = duration x fps
 count = subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0",
                         "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(video)],
-                       capture_output=True, text=True).stdout.strip()
+                       capture_output=True, text=True, stdin=subprocess.DEVNULL).stdout.strip()
 if count and abs(int(count) - round(dur * fps)) > 2:
     fails.append(f"frame count {count} != {round(dur * fps)} (dropped frames?)")
 else:
     notes.append(f"{count} frames")
 
 # black frames (glitch cuts are brief and not pure black; anything >= 0.08s of black is a fail)
-black = subprocess.run(["ffmpeg", "-i", str(video), "-vf", "blackdetect=d=0.08:pix_th=0.10", "-an", "-f", "null", "-"],
-                       capture_output=True, text=True).stderr
+black = subprocess.run(["ffmpeg", "-i", str(video), "-vf", "blackdetect=d=0.05:pic_th=0.999:pix_th=0.016", "-an", "-f", "null", "-"],
+                       capture_output=True, text=True, stdin=subprocess.DEVNULL).stderr
 blacks = re.findall(r"black_start:(\d+\.\d+)", black)
 if blacks:
     fails.append(f"black frames at {', '.join(blacks[:8])}s")
@@ -49,7 +49,7 @@ else:
 
 # audio peak
 vol = subprocess.run(["ffmpeg", "-i", str(video), "-af", "volumedetect", "-f", "null", "-"],
-                     capture_output=True, text=True).stderr
+                     capture_output=True, text=True, stdin=subprocess.DEVNULL).stderr
 m = re.search(r"max_volume:\s*(-?\d+\.?\d*)", vol)
 if m:
     mv = float(m.group(1))

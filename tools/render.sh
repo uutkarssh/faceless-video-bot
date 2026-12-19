@@ -3,7 +3,7 @@
 # repair of randomly dropped frames, then checks.
 #   usage: bash tools/render.sh <slug>
 # Output: out/<slug>_final.mp4  (1080x1920, 30 fps, H.264 + AAC)
-set -e
+set -e -o pipefail
 SLUG=$1
 cd "$(dirname "$0")/.."
 PY=python3

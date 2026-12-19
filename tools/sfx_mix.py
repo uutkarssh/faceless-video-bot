@@ -26,13 +26,13 @@ SR = 44100
 
 def load(path: Path) -> np.ndarray:
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"],
-                         capture_output=True, check=True).stdout
+                         capture_output=True, check=True, stdin=subprocess.DEVNULL).stdout
     return np.frombuffer(raw, dtype=np.float32).reshape(-1, 2).copy()
 
 
 voice = load(ROOT / recipe["voice"])
 vdur = float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=duration",
-                             "-of", "default=nw=1:nk=1", str(video)], capture_output=True, text=True).stdout.split()[0].strip(","))
+                             "-of", "default=nw=1:nk=1", str(video)], capture_output=True, text=True, stdin=subprocess.DEVNULL).stdout.split()[0].strip(","))
 vdur = max(vdur, len(voice) / SR)
 mix = np.concatenate([voice, np.zeros((max(0, int(vdur * SR) - len(voice)), 2), dtype=np.float32)])
 

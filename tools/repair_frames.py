@@ -9,7 +9,7 @@ from pathlib import Path
 
 comp, bundle, video, asrc, out, excl = sys.argv[1:7]
 num, den = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=r_frame_rate",
-                           "-of", "csv=p=0", video], capture_output=True, text=True).stdout.strip().split("/")
+                           "-of", "csv=p=0", video], capture_output=True, text=True, stdin=subprocess.DEVNULL).stdout.strip().split("/")
 FPS = round(int(num) / int(den))
 ex = [tuple(float(x) for x in r.split("-")) for r in excl.split(",") if r]
 tmp = Path(video).parent / ("." + Path(out).stem + "_repair")
