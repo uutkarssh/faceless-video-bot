@@ -1,0 +1,203 @@
+[
+ {
+  "id": "eniac",
+  "wikipedia": [
+   "ENIAC"
+  ],
+  "commons": [
+   "ENIAC at Moore School",
+   "ENIAC engineers programming"
+  ],
+  "pollinations": "ENIAC vacuum tube computer room 1946, black and white historical photo, giant room-sized computer with panels and cables, documentary style",
+  "pick": "ENIAC|Moore|programmer"
+ },
+ {
+  "id": "babbage",
+  "wikipedia": [
+   "Charles Babbage"
+  ],
+  "commons": [
+   "Charles Babbage 1860"
+  ],
+  "pollinations": "Charles Babbage Victorian portrait photograph 1860, sepia, formal, mathematician, historical documentary",
+  "pick": "Babbage"
+ },
+ {
+  "id": "difference_engine",
+  "wikipedia": [
+   "Difference engine",
+   "Analytical Engine"
+  ],
+  "commons": [
+   "Babbage Difference Engine Science Museum"
+  ],
+  "pollinations": "Babbage difference engine brass gears machine closeup, museum, dramatic light",
+  "pick": "engine|Difference"
+ },
+ {
+  "id": "ada",
+  "wikipedia": [
+   "Ada Lovelace"
+  ],
+  "commons": [
+   "Ada Lovelace portrait"
+  ],
+  "pollinations": "Ada Lovelace Victorian oil portrait painting 1838, first programmer, elegant dress, museum quality",
+  "pick": "Lovelace|Ada"
+ },
+ {
+  "id": "turing",
+  "wikipedia": [
+   "Alan Turing"
+  ],
+  "commons": [
+   "Alan Turing 1939"
+  ],
+  "pollinations": "Alan Turing portrait photograph 1940, codebreaker, suit and tie, black and white historical photo",
+  "pick": "[Tt]uring"
+ },
+ {
+  "id": "enigma",
+  "wikipedia": [
+   "Enigma machine"
+  ],
+  "commons": [
+   "Enigma machine rotors"
+  ],
+  "pollinations": "WW2 German Enigma cipher machine with glowing rotors, dramatic dark photo, closeup",
+  "pick": "[Ee]nigma"
+ },
+ {
+  "id": "vacuum_tube",
+  "wikipedia": [
+   "Vacuum tube"
+  ],
+  "commons": [
+   "vacuum tube glowing",
+   "triode vacuum tube"
+  ],
+  "pollinations": "glowing vintage vacuum tubes macro, warm orange glow, dark background, electronic valves, cinematic",
+  "pick": "tube|valve|triode"
+ },
+ {
+  "id": "transistor",
+  "wikipedia": [
+   "Point-contact transistor"
+  ],
+  "commons": [
+   "replica first transistor",
+   "replica of the first transistor"
+  ],
+  "pollinations": "replica of the first point-contact transistor 1947, germanium slab with gold contacts, macro museum photo, dramatic lighting",
+  "pick": "transistor"
+ },
+ {
+  "id": "intel4004",
+  "wikipedia": [
+   "Intel 4004"
+  ],
+  "commons": [
+   "Intel C4004"
+  ],
+  "pollinations": "Intel 4004 microprocessor chip 1971, black ceramic DIP package macro photo, museum piece, dramatic light",
+  "pick": "4004"
+ },
+ {
+  "id": "ibm_pc",
+  "wikipedia": [
+   "IBM Personal Computer"
+  ],
+  "commons": [
+   "IBM PC 5150"
+  ],
+  "pollinations": "IBM Personal Computer 5150 from 1981, beige box monitor keyboard, studio product photo, retro",
+  "pick": "5150|IBM[_ -]?(PC|pc|5150)"
+ },
+ {
+  "id": "apple2",
+  "wikipedia": [
+   "Apple II"
+  ],
+  "commons": [
+   "Apple II computer"
+  ],
+  "pollinations": "Apple II computer 1977, beige home computer with monitor showing color graphics, retro product photo",
+  "pick": "Apple"
+ },
+ {
+  "id": "berners_lee",
+  "wikipedia": [
+   "Tim Berners-Lee"
+  ],
+  "commons": [
+   "Tim Berners-Lee 2014"
+  ],
+  "pollinations": "Tim Berners-Lee inventor of the web, portrait, laptop sticker, conference photo",
+  "pick": "Berners|Tim"
+ },
+ {
+  "id": "first_website",
+  "wikipedia": [
+   "WorldWideWeb",
+   "Website"
+  ],
+  "commons": [
+   "WorldWideWeb browser NeXT",
+   "The first website"
+  ],
+  "pollinations": "1991 NeXT computer showing the first website WorldWideWeb browser, CERN, retro screenshot",
+  "pick": "NeXT|WorldWideWeb|web|screen|browser"
+ },
+ {
+  "id": "iphone",
+  "wikipedia": [
+   "IPhone (1st generation)"
+  ],
+  "commons": [
+   "original iPhone 2007"
+  ],
+  "pollinations": "original 2007 iPhone first generation, black slab with silver edge, homescreen, studio product photo, dark background",
+  "pick": "iPhone"
+ },
+ {
+  "id": "abacus",
+  "wikipedia": [
+   "Abacus"
+  ],
+  "commons": [
+   "abacus suanpan"
+  ],
+  "pollinations": "Chinese wooden abacus with beads, macro, dramatic side light, dark wood, cinematic",
+  "pick": "abacus|suanpan|soroban"
+ },
+ {
+  "id": "smartphone_modern",
+  "pexels": "person using smartphone night neon",
+  "pixabay": "smartphone night neon",
+  "pollinations": "closeup of hands holding a glowing smartphone at night in neon city, cinematic, cyan and amber bokeh"
+ },
+ {
+  "id": "circuit_macro",
+  "pexels": "circuit board macro dark",
+  "pixabay": "circuit board macro",
+  "pollinations": "macro photo of a modern circuit board, glowing cyan traces, dark navy background, cinematic depth of field"
+ },
+ {
+  "id": "ai_neural",
+  "pexels": "abstract data network lights",
+  "pixabay": "abstract network",
+  "pollinations": "abstract AI neural network of glowing nodes and connections, dark navy background, cyan and amber lights, cinematic 3d render"
+ },
+ {
+  "id": "server_room",
+  "video": true,
+  "pexelsVideo": "server room data center",
+  "pixabayVideo": "server room"
+ },
+ {
+  "id": "phone_hand",
+  "video": true,
+  "pexelsVideo": "person scrolling phone dark",
+  "pixabayVideo": "smartphone scrolling"
+ }
+]

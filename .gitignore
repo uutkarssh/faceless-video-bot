@@ -1,9 +1,15 @@
 node_modules/
 .venv/
-work/
 out/
 tmp/
 *.log
 .DS_Store
 .remotion/
 public/music/
+
+# work/ is scratch — except each reel's builder + media spec, which the pipeline needs
+work/*
+!work/history-of-computers/
+work/history-of-computers/*
+!work/history-of-computers/build.py
+!work/history-of-computers/media_spec.json
